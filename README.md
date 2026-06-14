@@ -1,0 +1,24 @@
+# Pierre Feilles
+
+Data scientist & developer — Python, TypeScript, data engineering.
+
+## Projects
+
+| Project | Description |
+|---|---|
+| [hubeau-data](https://github.com/pfei/hubeau-data) | Typed Python client for the Hub'Eau water data APIs — Pydantic v2, async, published on [PyPI](https://pypi.org/project/hubeau-data/) |
+| [hubeau-lab](https://github.com/pfei/hubeau-lab) | Real-world usage notebooks for hubeau-data — async bulk fetch, health dashboard, data coverage |
+| [tomate-cli](https://github.com/pfei/tomate-cli) | Pomodoro CLI timer with session labeling and detailed metrics — TypeScript/Ink |
+| [invoice-cleaner](https://github.com/pfei/invoice-cleaner) | PDF invoice parser — structured data extraction, no AI required |
+
+## Stack
+
+**Languages:** Python · TypeScript\
+**Data:** pandas · SQL · Pydantic · asyncio\
+**Tooling:** uv · mypy · pytest · ruff\
+**Domains:** data engineering · API clients · CLI tools · open data
+
+## Contact
+
+Open to freelance and contract work. Interested in data engineering, open data, and scientific computing.
+→ [pierre-feilles.fr](https://pierre-feilles.fr)
