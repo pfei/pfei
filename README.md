@@ -11,6 +11,7 @@ Data scientist & developer — Python, TypeScript, data engineering.
 | [hubeau-live](https://github.com/pfei/hubeau-live) | Real-time French hydrometric web app built on hubeau-data — FastAPI, React/TypeScript, Docker, live at [hubeau-live.pfei.net](https://hubeau-live.pfei.net) |
 | [tomate-cli](https://github.com/pfei/tomate-cli) | Pomodoro CLI timer with session labeling and detailed metrics — TypeScript/Ink |
 | [invoice-cleaner](https://github.com/pfei/invoice-cleaner) | PDF invoice parser — structured data extraction, no AI required |
+| [dotfiles](https://github.com/pfei/dotfiles) · [scripts](https://github.com/pfei/scripts) | Reproducible dev environment — Helix, zsh, tmux, SSH, automated setup across machines |
 
 ## Stack
 
