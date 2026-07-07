@@ -1,6 +1,6 @@
 # Pierre Feilles
 
-Data scientist & developer — Python, TypeScript, data engineering.
+Data engineer & developer
 
 ## Projects
 
