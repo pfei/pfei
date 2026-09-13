@@ -1,7 +1,5 @@
 # Pierre Feilles
 
-Data engineer & developer
-
 ## Projects
 
 | Project | Description |
